@@ -1,0 +1,16 @@
+Table Names from relational_schema_plsql.sql
+===========================================
+
+1. CUSTOMERS
+2. ADDRESSES
+3. CATEGORIES
+4. SUPPLIERS
+5. PRODUCTS
+6. WAREHOUSES
+7. INVENTORY
+8. ORDERS
+9. ORDER_ITEMS
+10. PAYMENTS
+11. AUDIT_LOG
+
+Total: 11 tables
